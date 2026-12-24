@@ -1,0 +1,7 @@
+{
+  "entities": [
+    {"name":"n3","edges":[{"rel":"supported_by","dst":"n1"}]},
+    {"name":"n2","edges":[]},
+    {"name":"n1","edges":[{"rel":"related_to","dst":"n2"}]}
+  ]
+}

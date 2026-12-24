@@ -1,0 +1,444 @@
+{
+  "nodes": [
+    {
+      "id": "edu_bloom",
+      "text": "Bloom's Taxonomy is a hierarchical framework for classifying educational learning objectives into levels of complexity: Remember, Understand, Apply, Analyze, Evaluate, Create.",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Bloom%27s_taxonomy"
+    },
+    {
+      "id": "edu_montessori",
+      "text": "The Montessori method emphasizes self-directed activity, hands-on learning, and collaborative play in child education.",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Montessori_education"
+    },
+    {
+      "id": "edu_mooc",
+      "text": "Massive Open Online Courses (MOOCs) provide free online education at scale through platforms like Coursera, edX, and Khan Academy.",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Massive_open_online_course"
+    },
+    {
+      "id": "edu_pedagogy",
+      "text": "Pedagogy is the method and practice of teaching, encompassing instructional strategies, assessment techniques, and curriculum design.",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Pedagogy"
+    },
+    {
+      "id": "edu_stem",
+      "text": "STEM education integrates Science, Technology, Engineering, and Mathematics to develop critical thinking and problem-solving skills.",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Science,_technology,_engineering,_and_mathematics"
+    },
+    {
+      "id": "edu_gamification",
+      "text": "Gamification applies game-design elements like points, badges, and leaderboards to educational contexts to boost engagement.",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Gamification_of_learning"
+    },
+    {
+      "id": "edu_special",
+      "text": "Special education provides tailored instruction for students with disabilities, including individualized education programs (IEPs).",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Special_education"
+    },
+    {
+      "id": "edu_literacy",
+      "text": "Literacy is the ability to read, write, and use language proficiently, forming the foundation of formal education worldwide.",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Literacy"
+    },
+    {
+      "id": "edu_curriculum",
+      "text": "A curriculum is a structured set of planned learning experiences and intended outcomes that guide educational instruction.",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Curriculum"
+    },
+    {
+      "id": "edu_assessment",
+      "text": "Educational assessment measures student learning through formative feedback, summative exams, and standardized testing.",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Educational_assessment"
+    },
+    {
+      "id": "edu_constructivism",
+      "text": "Constructivism in education posits that learners actively construct knowledge through experience rather than passively receiving it.",
+      "type": "education",
+      "wiki_url": "https://en.wikipedia.org/wiki/Constructivism_(philosophy_of_education)"
+    },
+    {
+      "id": "health_epi",
+      "text": "Epidemiology studies the distribution and determinants of diseases in populations to control health problems.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Epidemiology"
+    },
+    {
+      "id": "health_telemedicine",
+      "text": "Telemedicine delivers healthcare remotely through telecommunications technology, enabling virtual consultations and remote monitoring.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Telemedicine"
+    },
+    {
+      "id": "health_ehr",
+      "text": "Electronic Health Records (EHR) digitize patient medical histories, improving care coordination and reducing medical errors.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Electronic_health_record"
+    },
+    {
+      "id": "health_clinical",
+      "text": "Clinical trials are research studies that test new medical treatments, drugs, or devices in human volunteers to evaluate safety and effectiveness.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Clinical_trial"
+    },
+    {
+      "id": "health_who",
+      "text": "The World Health Organization (WHO) coordinates international public health efforts, disease surveillance, and health policy.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/World_Health_Organization"
+    },
+    {
+      "id": "health_vaccine",
+      "text": "Vaccines stimulate the immune system to develop protection against specific infectious diseases like measles, polio, and COVID-19.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Vaccine"
+    },
+    {
+      "id": "health_mental",
+      "text": "Mental health encompasses emotional, psychological, and social well-being, affecting how people think, feel, and behave.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Mental_health"
+    },
+    {
+      "id": "health_genomics",
+      "text": "Genomic medicine uses an individual's genetic information to guide clinical decisions, enabling personalized treatment.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Genomic_medicine"
+    },
+    {
+      "id": "health_pharma",
+      "text": "Pharmacology studies drug action, interaction and side effects, forming the scientific basis for therapeutic medicine.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Pharmacology"
+    },
+    {
+      "id": "health_nutrition",
+      "text": "Nutrition science studies how food components affect growth, metabolism, and disease prevention in the human body.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Nutrition"
+    },
+    {
+      "id": "health_surgery",
+      "text": "Surgery is a medical practice involving manual or instrumental techniques to treat diseases, injuries, or deformities.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Surgery"
+    },
+    {
+      "id": "health_public",
+      "text": "Public health focuses on protecting and improving community health through disease prevention, education, and policy.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Public_health"
+    },
+    {
+      "id": "health_ai_diag",
+      "text": "AI-powered medical diagnosis uses machine learning algorithms to detect diseases from medical images, lab results, and symptoms.",
+      "type": "healthcare",
+      "wiki_url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare"
+    },
+    {
+      "id": "cs_algo",
+      "text": "Algorithms are step-by-step procedures for calculations and data processing, fundamental to all computer programs.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Algorithm"
+    },
+    {
+      "id": "cs_ml",
+      "text": "Machine learning enables computers to learn patterns from data without being explicitly programmed, powering recommendation systems and autonomous vehicles.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Machine_learning"
+    },
+    {
+      "id": "cs_dl",
+      "text": "Deep learning uses multi-layered neural networks to learn hierarchical representations of data for tasks like image recognition and NLP.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Deep_learning"
+    },
+    {
+      "id": "cs_nlp",
+      "text": "Natural Language Processing (NLP) enables computers to understand, interpret, and generate human language.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Natural_language_processing"
+    },
+    {
+      "id": "cs_crypto",
+      "text": "Cryptography secures information through encryption algorithms, protecting data confidentiality and integrity.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Cryptography"
+    },
+    {
+      "id": "cs_db",
+      "text": "Database management systems organize, store, and retrieve structured data efficiently using SQL and NoSQL technologies.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Database"
+    },
+    {
+      "id": "cs_network",
+      "text": "Computer networking connects devices to share resources through protocols like TCP/IP, enabling the Internet and cloud computing.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Computer_network"
+    },
+    {
+      "id": "cs_graph",
+      "text": "Graph theory studies mathematical structures of nodes and edges, applied in social networks, routing, and knowledge representation.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Graph_theory"
+    },
+    {
+      "id": "cs_hash",
+      "text": "Hash tables provide O(1) average-time key-value lookups using hash functions, essential for caches, databases, and cryptography.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Hash_table"
+    },
+    {
+      "id": "cs_cloud",
+      "text": "Cloud computing delivers on-demand computing resources over the internet, including servers, storage, and AI services.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Cloud_computing"
+    },
+    {
+      "id": "cs_cyber",
+      "text": "Cybersecurity protects systems, networks, and programs from digital attacks, unauthorized access, and data breaches.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Computer_security"
+    },
+    {
+      "id": "cs_os",
+      "text": "Operating systems manage computer hardware and software resources, providing services like process scheduling and memory management.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Operating_system"
+    },
+    {
+      "id": "cs_blockchain",
+      "text": "Blockchain is a distributed ledger technology that records transactions in a secure, transparent, and immutable manner.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Blockchain"
+    },
+    {
+      "id": "cs_quantum",
+      "text": "Quantum computing uses quantum-mechanical phenomena like superposition and entanglement to perform computations exponentially faster.",
+      "type": "computer_science",
+      "wiki_url": "https://en.wikipedia.org/wiki/Quantum_computing"
+    }
+  ],
+  "links": [
+    {
+      "source": "edu_bloom",
+      "target": "edu_assessment",
+      "label": "guides"
+    },
+    {
+      "source": "edu_montessori",
+      "target": "edu_constructivism",
+      "label": "aligns_with"
+    },
+    {
+      "source": "edu_pedagogy",
+      "target": "edu_bloom",
+      "label": "uses_framework"
+    },
+    {
+      "source": "edu_pedagogy",
+      "target": "edu_curriculum",
+      "label": "designs"
+    },
+    {
+      "source": "edu_pedagogy",
+      "target": "edu_assessment",
+      "label": "uses"
+    },
+    {
+      "source": "edu_stem",
+      "target": "edu_curriculum",
+      "label": "shapes"
+    },
+    {
+      "source": "edu_gamification",
+      "target": "health_mental",
+      "label": "improves"
+    },
+    {
+      "source": "edu_special",
+      "target": "edu_assessment",
+      "label": "adapts"
+    },
+    {
+      "source": "edu_literacy",
+      "target": "edu_pedagogy",
+      "label": "foundation_of"
+    },
+    {
+      "source": "health_epi",
+      "target": "health_public",
+      "label": "informs"
+    },
+    {
+      "source": "health_epi",
+      "target": "health_vaccine",
+      "label": "studies"
+    },
+    {
+      "source": "health_epi",
+      "target": "edu_stem",
+      "label": "studied_in"
+    },
+    {
+      "source": "health_ehr",
+      "target": "health_telemedicine",
+      "label": "supports"
+    },
+    {
+      "source": "health_clinical",
+      "target": "health_pharma",
+      "label": "tests"
+    },
+    {
+      "source": "health_clinical",
+      "target": "health_vaccine",
+      "label": "validates"
+    },
+    {
+      "source": "health_who",
+      "target": "health_public",
+      "label": "coordinates"
+    },
+    {
+      "source": "health_who",
+      "target": "health_vaccine",
+      "label": "distributes"
+    },
+    {
+      "source": "health_mental",
+      "target": "health_public",
+      "label": "part_of"
+    },
+    {
+      "source": "health_genomics",
+      "target": "health_pharma",
+      "label": "personalizes"
+    },
+    {
+      "source": "health_nutrition",
+      "target": "health_public",
+      "label": "contributes_to"
+    },
+    {
+      "source": "health_surgery",
+      "target": "health_ehr",
+      "label": "documented_in"
+    },
+    {
+      "source": "health_public",
+      "target": "edu_literacy",
+      "label": "requires"
+    },
+    {
+      "source": "health_ai_diag",
+      "target": "health_genomics",
+      "label": "analyzes"
+    },
+    {
+      "source": "cs_algo",
+      "target": "cs_hash",
+      "label": "uses"
+    },
+    {
+      "source": "cs_algo",
+      "target": "cs_graph",
+      "label": "applies"
+    },
+    {
+      "source": "cs_ml",
+      "target": "cs_dl",
+      "label": "includes"
+    },
+    {
+      "source": "cs_ml",
+      "target": "health_ai_diag",
+      "label": "powers"
+    },
+    {
+      "source": "cs_dl",
+      "target": "cs_nlp",
+      "label": "powers"
+    },
+    {
+      "source": "cs_dl",
+      "target": "health_genomics",
+      "label": "analyzes"
+    },
+    {
+      "source": "cs_nlp",
+      "target": "edu_assessment",
+      "label": "automates"
+    },
+    {
+      "source": "cs_crypto",
+      "target": "cs_cyber",
+      "label": "enables"
+    },
+    {
+      "source": "cs_crypto",
+      "target": "cs_blockchain",
+      "label": "secures"
+    },
+    {
+      "source": "cs_db",
+      "target": "cs_cloud",
+      "label": "deployed_on"
+    },
+    {
+      "source": "cs_db",
+      "target": "health_ehr",
+      "label": "stores"
+    },
+    {
+      "source": "cs_network",
+      "target": "cs_cloud",
+      "label": "enables"
+    },
+    {
+      "source": "cs_network",
+      "target": "cs_cyber",
+      "label": "protected_by"
+    },
+    {
+      "source": "cs_network",
+      "target": "health_telemedicine",
+      "label": "enables"
+    },
+    {
+      "source": "cs_cloud",
+      "target": "edu_mooc",
+      "label": "hosts"
+    },
+    {
+      "source": "cs_cyber",
+      "target": "health_ehr",
+      "label": "protects"
+    },
+    {
+      "source": "cs_os",
+      "target": "cs_network",
+      "label": "manages"
+    },
+    {
+      "source": "cs_blockchain",
+      "target": "health_clinical",
+      "label": "tracks"
+    },
+    {
+      "source": "cs_quantum",
+      "target": "cs_crypto",
+      "label": "threatens"
+    }
+  ]
+}

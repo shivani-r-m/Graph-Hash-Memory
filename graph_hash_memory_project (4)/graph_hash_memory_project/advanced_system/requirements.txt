@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+networkx
+matplotlib
+sentence-transformers
+numpy
+scikit-learn
+wikipedia-api
+pydantic
+python-multipart
+jinja2

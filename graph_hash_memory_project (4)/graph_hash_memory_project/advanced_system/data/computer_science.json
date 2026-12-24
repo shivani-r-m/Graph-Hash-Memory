@@ -1,0 +1,506 @@
+{
+    "nodes": [
+        {
+            "id": "cs_hash_table",
+            "text": "Hash table is a data structure that implements an associative array",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_hashing",
+            "text": "Hashing is the process of mapping data to fixed-size values using a hash function",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_collision",
+            "text": "Hash collision occurs when two different keys hash to the same index",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_chaining",
+            "text": "Chaining is a collision resolution technique using linked lists",
+            "type": "technique",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_o1_lookup",
+            "text": "O(1) time complexity means constant time regardless of input size",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_graph_theory",
+            "text": "Graph theory studies mathematical structures used to model pairwise relations",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_node",
+            "text": "A node is a fundamental unit of a graph representing an entity",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_edge",
+            "text": "An edge connects two nodes in a graph representing a relationship",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_directed_graph",
+            "text": "A directed graph has edges with specific direction from source to target",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_shortest_path",
+            "text": "Shortest path algorithms find the minimum distance between nodes",
+            "type": "algorithm",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_bfs",
+            "text": "Breadth-first search explores graph level by level",
+            "type": "algorithm",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_dfs",
+            "text": "Depth-first search explores graph by going as deep as possible",
+            "type": "algorithm",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_database",
+            "text": "A database is an organized collection of structured information",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_index",
+            "text": "Database index improves the speed of data retrieval operations",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_query",
+            "text": "A database query is a request for data from a database",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_sql",
+            "text": "SQL is a standard language for managing relational databases",
+            "type": "language",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_nosql",
+            "text": "NoSQL databases provide flexible schemas for unstructured data",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_network",
+            "text": "Computer network connects devices to share resources and information",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_routing",
+            "text": "Routing determines the path data takes through a network",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_algorithm",
+            "text": "An algorithm is a step-by-step procedure for solving a problem",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_complexity",
+            "text": "Time complexity measures how algorithm runtime grows with input size",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_big_o",
+            "text": "Big O notation describes the upper bound of algorithm complexity",
+            "type": "notation",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_data_structure",
+            "text": "Data structure organizes and stores data for efficient access",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_array",
+            "text": "Array stores elements in contiguous memory locations",
+            "type": "data_structure",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_linked_list",
+            "text": "Linked list stores elements in nodes connected by pointers",
+            "type": "data_structure",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_tree",
+            "text": "Tree is a hierarchical data structure with root and child nodes",
+            "type": "data_structure",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_binary_tree",
+            "text": "Binary tree has at most two children per node",
+            "type": "data_structure",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_heap",
+            "text": "Heap is a specialized tree-based data structure",
+            "type": "data_structure",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_stack",
+            "text": "Stack follows Last-In-First-Out (LIFO) principle",
+            "type": "data_structure",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_queue",
+            "text": "Queue follows First-In-First-Out (FIFO) principle",
+            "type": "data_structure",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_sorting",
+            "text": "Sorting arranges data in a specific order",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_searching",
+            "text": "Searching finds specific elements in a data structure",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_binary_search",
+            "text": "Binary search finds elements in sorted arrays with O(log n) complexity",
+            "type": "algorithm",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_quicksort",
+            "text": "Quicksort is an efficient divide-and-conquer sorting algorithm",
+            "type": "algorithm",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_mergesort",
+            "text": "Mergesort divides array and merges sorted subarrays",
+            "type": "algorithm",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_recursion",
+            "text": "Recursion is when a function calls itself to solve subproblems",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_dynamic_programming",
+            "text": "Dynamic programming solves problems by breaking into overlapping subproblems",
+            "type": "technique",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_greedy",
+            "text": "Greedy algorithms make locally optimal choices at each step",
+            "type": "technique",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_api",
+            "text": "API defines how software components communicate",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_rest",
+            "text": "REST is an architectural style for web services",
+            "type": "architecture",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_json",
+            "text": "JSON is a lightweight data interchange format",
+            "type": "format",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_xml",
+            "text": "XML is a markup language for encoding documents",
+            "type": "format",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_encryption",
+            "text": "Encryption converts data into coded form for security",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_authentication",
+            "text": "Authentication verifies the identity of users or systems",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_cache",
+            "text": "Cache stores frequently accessed data for faster retrieval",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_cdn",
+            "text": "Content Delivery Network distributes content across multiple servers",
+            "type": "infrastructure",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_load_balancer",
+            "text": "Load balancer distributes network traffic across servers",
+            "type": "infrastructure",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_microservices",
+            "text": "Microservices architecture structures application as collection of services",
+            "type": "architecture",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_machine_learning",
+            "text": "Machine learning enables systems to learn from data",
+            "type": "concept",
+            "domain": "computer_science"
+        },
+        {
+            "id": "cs_neural_network",
+            "text": "Neural networks are computing systems inspired by biological brains",
+            "type": "concept",
+            "domain": "computer_science"
+        }
+    ],
+    "edges": [
+        {
+            "source": "cs_hashing",
+            "target": "cs_hash_table",
+            "relationship": "uses"
+        },
+        {
+            "source": "cs_hash_table",
+            "target": "cs_o1_lookup",
+            "relationship": "provides"
+        },
+        {
+            "source": "cs_hashing",
+            "target": "cs_collision",
+            "relationship": "can_cause"
+        },
+        {
+            "source": "cs_collision",
+            "target": "cs_chaining",
+            "relationship": "resolved_by"
+        },
+        {
+            "source": "cs_graph_theory",
+            "target": "cs_node",
+            "relationship": "contains"
+        },
+        {
+            "source": "cs_graph_theory",
+            "target": "cs_edge",
+            "relationship": "contains"
+        },
+        {
+            "source": "cs_node",
+            "target": "cs_edge",
+            "relationship": "connected_by"
+        },
+        {
+            "source": "cs_directed_graph",
+            "target": "cs_graph_theory",
+            "relationship": "type_of"
+        },
+        {
+            "source": "cs_shortest_path",
+            "target": "cs_graph_theory",
+            "relationship": "applies_to"
+        },
+        {
+            "source": "cs_bfs",
+            "target": "cs_shortest_path",
+            "relationship": "finds"
+        },
+        {
+            "source": "cs_dfs",
+            "target": "cs_graph_theory",
+            "relationship": "traverses"
+        },
+        {
+            "source": "cs_routing",
+            "target": "cs_shortest_path",
+            "relationship": "uses"
+        },
+        {
+            "source": "cs_routing",
+            "target": "cs_network",
+            "relationship": "part_of"
+        },
+        {
+            "source": "cs_database",
+            "target": "cs_index",
+            "relationship": "uses"
+        },
+        {
+            "source": "cs_index",
+            "target": "cs_hash_table",
+            "relationship": "implemented_with"
+        },
+        {
+            "source": "cs_query",
+            "target": "cs_database",
+            "relationship": "accesses"
+        },
+        {
+            "source": "cs_sql",
+            "target": "cs_database",
+            "relationship": "manages"
+        },
+        {
+            "source": "cs_nosql",
+            "target": "cs_database",
+            "relationship": "type_of"
+        },
+        {
+            "source": "cs_algorithm",
+            "target": "cs_complexity",
+            "relationship": "has"
+        },
+        {
+            "source": "cs_complexity",
+            "target": "cs_big_o",
+            "relationship": "measured_by"
+        },
+        {
+            "source": "cs_data_structure",
+            "target": "cs_array",
+            "relationship": "includes"
+        },
+        {
+            "source": "cs_data_structure",
+            "target": "cs_linked_list",
+            "relationship": "includes"
+        },
+        {
+            "source": "cs_data_structure",
+            "target": "cs_tree",
+            "relationship": "includes"
+        },
+        {
+            "source": "cs_tree",
+            "target": "cs_binary_tree",
+            "relationship": "type_of"
+        },
+        {
+            "source": "cs_tree",
+            "target": "cs_heap",
+            "relationship": "type_of"
+        },
+        {
+            "source": "cs_data_structure",
+            "target": "cs_stack",
+            "relationship": "includes"
+        },
+        {
+            "source": "cs_data_structure",
+            "target": "cs_queue",
+            "relationship": "includes"
+        },
+        {
+            "source": "cs_binary_search",
+            "target": "cs_searching",
+            "relationship": "type_of"
+        },
+        {
+            "source": "cs_quicksort",
+            "target": "cs_sorting",
+            "relationship": "type_of"
+        },
+        {
+            "source": "cs_mergesort",
+            "target": "cs_sorting",
+            "relationship": "type_of"
+        },
+        {
+            "source": "cs_quicksort",
+            "target": "cs_recursion",
+            "relationship": "uses"
+        },
+        {
+            "source": "cs_dynamic_programming",
+            "target": "cs_algorithm",
+            "relationship": "technique_for"
+        },
+        {
+            "source": "cs_greedy",
+            "target": "cs_algorithm",
+            "relationship": "technique_for"
+        },
+        {
+            "source": "cs_rest",
+            "target": "cs_api",
+            "relationship": "type_of"
+        },
+        {
+            "source": "cs_api",
+            "target": "cs_json",
+            "relationship": "uses"
+        },
+        {
+            "source": "cs_cache",
+            "target": "cs_o1_lookup",
+            "relationship": "provides"
+        },
+        {
+            "source": "cs_cdn",
+            "target": "cs_cache",
+            "relationship": "uses"
+        },
+        {
+            "source": "cs_load_balancer",
+            "target": "cs_network",
+            "relationship": "part_of"
+        },
+        {
+            "source": "cs_microservices",
+            "target": "cs_api",
+            "relationship": "uses"
+        },
+        {
+            "source": "cs_neural_network",
+            "target": "cs_machine_learning",
+            "relationship": "part_of"
+        }
+    ]
+}

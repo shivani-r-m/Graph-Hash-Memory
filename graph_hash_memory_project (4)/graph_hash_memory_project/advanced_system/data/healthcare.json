@@ -1,0 +1,486 @@
+{
+    "nodes": [
+        {
+            "id": "health_heart",
+            "text": "The heart is a muscular organ that pumps blood throughout the body",
+            "type": "anatomy",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_blood_pressure",
+            "text": "Blood pressure measures the force of blood against artery walls",
+            "type": "vital_sign",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_hypertension",
+            "text": "Hypertension is chronically elevated blood pressure",
+            "type": "condition",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_cardiovascular",
+            "text": "Cardiovascular system includes heart and blood vessels",
+            "type": "system",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_diabetes",
+            "text": "Diabetes is a metabolic disorder affecting blood sugar regulation",
+            "type": "condition",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_insulin",
+            "text": "Insulin is a hormone that regulates blood glucose levels",
+            "type": "hormone",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_glucose",
+            "text": "Glucose is the primary energy source for cells",
+            "type": "molecule",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_brain",
+            "text": "The brain controls all body functions and processes information",
+            "type": "anatomy",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_neuron",
+            "text": "Neurons are specialized cells that transmit nerve impulses",
+            "type": "cell",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_synapse",
+            "text": "Synapse is the junction between two neurons",
+            "type": "structure",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_immune_system",
+            "text": "Immune system defends the body against pathogens",
+            "type": "system",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_antibody",
+            "text": "Antibodies are proteins that neutralize pathogens",
+            "type": "protein",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_vaccine",
+            "text": "Vaccines stimulate immune response to prevent diseases",
+            "type": "treatment",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_virus",
+            "text": "Viruses are infectious agents that replicate inside host cells",
+            "type": "pathogen",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_bacteria",
+            "text": "Bacteria are single-celled microorganisms",
+            "type": "pathogen",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_antibiotic",
+            "text": "Antibiotics kill or inhibit bacterial growth",
+            "type": "medication",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_dna",
+            "text": "DNA carries genetic information in living organisms",
+            "type": "molecule",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_gene",
+            "text": "Genes are units of heredity made of DNA",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_mutation",
+            "text": "Mutation is a change in DNA sequence",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_cancer",
+            "text": "Cancer is uncontrolled cell growth and division",
+            "type": "condition",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_chemotherapy",
+            "text": "Chemotherapy uses drugs to kill cancer cells",
+            "type": "treatment",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_radiation",
+            "text": "Radiation therapy uses high-energy rays to destroy cancer cells",
+            "type": "treatment",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_surgery",
+            "text": "Surgery is a medical procedure involving incision",
+            "type": "treatment",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_anesthesia",
+            "text": "Anesthesia induces loss of sensation for medical procedures",
+            "type": "medication",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_diagnosis",
+            "text": "Diagnosis identifies disease through examination and tests",
+            "type": "process",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_symptom",
+            "text": "Symptoms are physical or mental features indicating disease",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_prognosis",
+            "text": "Prognosis predicts the likely course of a disease",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_prevention",
+            "text": "Prevention reduces risk of disease occurrence",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_nutrition",
+            "text": "Nutrition is the process of obtaining food for health",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_vitamin",
+            "text": "Vitamins are essential nutrients required in small amounts",
+            "type": "nutrient",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_protein",
+            "text": "Proteins are essential macromolecules for body structure",
+            "type": "nutrient",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_exercise",
+            "text": "Exercise is physical activity to improve health and fitness",
+            "type": "intervention",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_metabolism",
+            "text": "Metabolism is the set of chemical reactions in living organisms",
+            "type": "process",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_obesity",
+            "text": "Obesity is excessive body fat accumulation",
+            "type": "condition",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_mental_health",
+            "text": "Mental health encompasses emotional and psychological well-being",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_depression",
+            "text": "Depression is a mood disorder causing persistent sadness",
+            "type": "condition",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_anxiety",
+            "text": "Anxiety is excessive worry and fear response",
+            "type": "condition",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_therapy",
+            "text": "Therapy treats mental or physical disorders",
+            "type": "treatment",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_medication",
+            "text": "Medication is a drug used to treat or prevent disease",
+            "type": "treatment",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_dosage",
+            "text": "Dosage is the amount of medication prescribed",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_side_effect",
+            "text": "Side effects are unintended effects of medication",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_clinical_trial",
+            "text": "Clinical trials test new medical treatments",
+            "type": "research",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_placebo",
+            "text": "Placebo is an inactive substance used as control",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_epidemiology",
+            "text": "Epidemiology studies disease patterns in populations",
+            "type": "field",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_pandemic",
+            "text": "Pandemic is a disease outbreak across multiple countries",
+            "type": "concept",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_quarantine",
+            "text": "Quarantine isolates individuals to prevent disease spread",
+            "type": "intervention",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_telemedicine",
+            "text": "Telemedicine provides healthcare remotely using technology",
+            "type": "service",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_ehr",
+            "text": "Electronic Health Records digitally store patient information",
+            "type": "technology",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_mri",
+            "text": "MRI uses magnetic fields to create detailed body images",
+            "type": "diagnostic",
+            "domain": "healthcare"
+        },
+        {
+            "id": "health_xray",
+            "text": "X-rays use electromagnetic radiation to image internal structures",
+            "type": "diagnostic",
+            "domain": "healthcare"
+        }
+    ],
+    "edges": [
+        {
+            "source": "health_heart",
+            "target": "health_cardiovascular",
+            "relationship": "part_of"
+        },
+        {
+            "source": "health_blood_pressure",
+            "target": "health_cardiovascular",
+            "relationship": "measures"
+        },
+        {
+            "source": "health_hypertension",
+            "target": "health_blood_pressure",
+            "relationship": "characterized_by"
+        },
+        {
+            "source": "health_insulin",
+            "target": "health_glucose",
+            "relationship": "regulates"
+        },
+        {
+            "source": "health_diabetes",
+            "target": "health_insulin",
+            "relationship": "affects"
+        },
+        {
+            "source": "health_brain",
+            "target": "health_neuron",
+            "relationship": "contains"
+        },
+        {
+            "source": "health_neuron",
+            "target": "health_synapse",
+            "relationship": "connected_by"
+        },
+        {
+            "source": "health_immune_system",
+            "target": "health_antibody",
+            "relationship": "produces"
+        },
+        {
+            "source": "health_vaccine",
+            "target": "health_immune_system",
+            "relationship": "stimulates"
+        },
+        {
+            "source": "health_antibody",
+            "target": "health_virus",
+            "relationship": "neutralizes"
+        },
+        {
+            "source": "health_antibody",
+            "target": "health_bacteria",
+            "relationship": "neutralizes"
+        },
+        {
+            "source": "health_antibiotic",
+            "target": "health_bacteria",
+            "relationship": "kills"
+        },
+        {
+            "source": "health_gene",
+            "target": "health_dna",
+            "relationship": "made_of"
+        },
+        {
+            "source": "health_mutation",
+            "target": "health_dna",
+            "relationship": "changes"
+        },
+        {
+            "source": "health_cancer",
+            "target": "health_mutation",
+            "relationship": "caused_by"
+        },
+        {
+            "source": "health_chemotherapy",
+            "target": "health_cancer",
+            "relationship": "treats"
+        },
+        {
+            "source": "health_radiation",
+            "target": "health_cancer",
+            "relationship": "treats"
+        },
+        {
+            "source": "health_surgery",
+            "target": "health_anesthesia",
+            "relationship": "uses"
+        },
+        {
+            "source": "health_diagnosis",
+            "target": "health_symptom",
+            "relationship": "based_on"
+        },
+        {
+            "source": "health_diagnosis",
+            "target": "health_prognosis",
+            "relationship": "leads_to"
+        },
+        {
+            "source": "health_prevention",
+            "target": "health_vaccine",
+            "relationship": "includes"
+        },
+        {
+            "source": "health_nutrition",
+            "target": "health_vitamin",
+            "relationship": "includes"
+        },
+        {
+            "source": "health_nutrition",
+            "target": "health_protein",
+            "relationship": "includes"
+        },
+        {
+            "source": "health_exercise",
+            "target": "health_metabolism",
+            "relationship": "affects"
+        },
+        {
+            "source": "health_obesity",
+            "target": "health_nutrition",
+            "relationship": "related_to"
+        },
+        {
+            "source": "health_depression",
+            "target": "health_mental_health",
+            "relationship": "affects"
+        },
+        {
+            "source": "health_anxiety",
+            "target": "health_mental_health",
+            "relationship": "affects"
+        },
+        {
+            "source": "health_therapy",
+            "target": "health_depression",
+            "relationship": "treats"
+        },
+        {
+            "source": "health_medication",
+            "target": "health_dosage",
+            "relationship": "has"
+        },
+        {
+            "source": "health_medication",
+            "target": "health_side_effect",
+            "relationship": "may_cause"
+        },
+        {
+            "source": "health_clinical_trial",
+            "target": "health_placebo",
+            "relationship": "uses"
+        },
+        {
+            "source": "health_epidemiology",
+            "target": "health_pandemic",
+            "relationship": "studies"
+        },
+        {
+            "source": "health_quarantine",
+            "target": "health_pandemic",
+            "relationship": "controls"
+        },
+        {
+            "source": "health_telemedicine",
+            "target": "health_ehr",
+            "relationship": "uses"
+        },
+        {
+            "source": "health_mri",
+            "target": "health_diagnosis",
+            "relationship": "aids"
+        },
+        {
+            "source": "health_xray",
+            "target": "health_diagnosis",
+            "relationship": "aids"
+        }
+    ]
+}

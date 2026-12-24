@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindGraph: Neural Memory Interface</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="//unpkg.com/3d-force-graph"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;500;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar: Controls -->
+        <aside class="sidebar glass-panel">
+            <div class="logo">
+                <h1>MIND<span class="highlight">GRAPH</span></h1>
+                <p class="subtitle">Neural Memory Interface</p>
+            </div>
+
+            <div class="search-section">
+                <input type="text" id="search-input" placeholder="Query the graph..." />
+                <button id="search-btn" class="neon-btn">SEARCH</button>
+                <div id="suggestions" class="suggestions-box hidden"></div>
+            </div>
+
+            <div class="tools-section">
+                <h3>Unique Features</h3>
+                
+                <div class="tool-card">
+                    <h4>Analogy Engine</h4>
+                    <div class="mini-form">
+                        <input type="text" id="analogy-a" placeholder="A (e.g. CPU)" class="mini-input">
+                        <span class="operator">is to</span>
+                        <input type="text" id="analogy-b" placeholder="B (e.g. Computer)" class="mini-input">
+                        <span class="operator">as</span>
+                        <input type="text" id="analogy-c" placeholder="C (e.g. Brain)" class="mini-input">
+                        <span class="operator">is to ?</span>
+                        <button id="analogy-btn" class="neon-btn-small">SOLVE</button>
+                    </div>
+                    <div id="analogy-result" class="result-text"></div>
+                </div>
+
+                <div class="tool-card">
+                    <h4>Podcast Generator</h4>
+                    <div class="mini-form">
+                         <input type="text" id="podcast-topic" placeholder="Topic" class="mini-input">
+                         <button id="podcast-btn" class="neon-btn-small">GENERATE</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="podcast-player" class="podcast-player hidden glass-panel">
+                <h4>Generated Podcast Script</h4>
+                <div id="podcast-content" class="script-content"></div>
+                <button id="close-podcast" class="close-btn">×</button>
+            </div>
+
+        </aside>
+
+        <!-- Main Area: 3D Graph -->
+        <main class="main-view">
+            <div id="3d-graph"></div>
+            <div class="overlay-stats">
+                <div>Nodes: <span id="node-count">0</span></div>
+                <div>Edges: <span id="edge-count">0</span></div>
+            </div>
+        </main>
+
+        <!-- Right Panel: Context & Details -->
+        <aside class="details-panel glass-panel">
+            <h3>Context</h3>
+            <div id="results-container">
+                <div class="placeholder-text">Run a search to see context.</div>
+            </div>
+            
+            <div class="chart-container">
+                 <h4>Confidence Distribution</h4>
+                 <div id="confidence-chart" class="simple-bar-chart"></div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

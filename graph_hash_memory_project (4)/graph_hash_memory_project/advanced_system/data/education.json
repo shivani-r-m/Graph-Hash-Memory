@@ -1,0 +1,481 @@
+{
+    "nodes": [
+        {
+            "id": "edu_learning",
+            "text": "Learning is the acquisition of knowledge or skills through experience",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_pedagogy",
+            "text": "Pedagogy is the method and practice of teaching",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_curriculum",
+            "text": "Curriculum is the planned course of study in education",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_assessment",
+            "text": "Assessment evaluates student learning and progress",
+            "type": "process",
+            "domain": "education"
+        },
+        {
+            "id": "edu_formative",
+            "text": "Formative assessment monitors student learning during instruction",
+            "type": "assessment_type",
+            "domain": "education"
+        },
+        {
+            "id": "edu_summative",
+            "text": "Summative assessment evaluates learning at the end of instruction",
+            "type": "assessment_type",
+            "domain": "education"
+        },
+        {
+            "id": "edu_bloom_taxonomy",
+            "text": "Bloom's Taxonomy classifies learning objectives by complexity",
+            "type": "framework",
+            "domain": "education"
+        },
+        {
+            "id": "edu_critical_thinking",
+            "text": "Critical thinking analyzes and evaluates information objectively",
+            "type": "skill",
+            "domain": "education"
+        },
+        {
+            "id": "edu_metacognition",
+            "text": "Metacognition is awareness and understanding of one's own thought processes",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_scaffolding",
+            "text": "Scaffolding provides temporary support for learning new concepts",
+            "type": "technique",
+            "domain": "education"
+        },
+        {
+            "id": "edu_differentiation",
+            "text": "Differentiation tailors instruction to individual student needs",
+            "type": "technique",
+            "domain": "education"
+        },
+        {
+            "id": "edu_collaborative_learning",
+            "text": "Collaborative learning involves students working together",
+            "type": "approach",
+            "domain": "education"
+        },
+        {
+            "id": "edu_active_learning",
+            "text": "Active learning engages students in the learning process",
+            "type": "approach",
+            "domain": "education"
+        },
+        {
+            "id": "edu_inquiry_based",
+            "text": "Inquiry-based learning uses questions to drive investigation",
+            "type": "approach",
+            "domain": "education"
+        },
+        {
+            "id": "edu_project_based",
+            "text": "Project-based learning uses real-world projects",
+            "type": "approach",
+            "domain": "education"
+        },
+        {
+            "id": "edu_flipped_classroom",
+            "text": "Flipped classroom reverses traditional lecture and homework",
+            "type": "model",
+            "domain": "education"
+        },
+        {
+            "id": "edu_blended_learning",
+            "text": "Blended learning combines online and face-to-face instruction",
+            "type": "model",
+            "domain": "education"
+        },
+        {
+            "id": "edu_online_learning",
+            "text": "Online learning delivers education via the internet",
+            "type": "model",
+            "domain": "education"
+        },
+        {
+            "id": "edu_lms",
+            "text": "Learning Management System organizes and delivers educational content",
+            "type": "technology",
+            "domain": "education"
+        },
+        {
+            "id": "edu_mooc",
+            "text": "MOOC provides massive open online courses",
+            "type": "platform",
+            "domain": "education"
+        },
+        {
+            "id": "edu_gamification",
+            "text": "Gamification applies game elements to learning",
+            "type": "technique",
+            "domain": "education"
+        },
+        {
+            "id": "edu_motivation",
+            "text": "Motivation drives students to engage in learning",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_intrinsic",
+            "text": "Intrinsic motivation comes from internal satisfaction",
+            "type": "motivation_type",
+            "domain": "education"
+        },
+        {
+            "id": "edu_extrinsic",
+            "text": "Extrinsic motivation comes from external rewards",
+            "type": "motivation_type",
+            "domain": "education"
+        },
+        {
+            "id": "edu_feedback",
+            "text": "Feedback provides information about performance",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_rubric",
+            "text": "Rubric defines criteria for assessing student work",
+            "type": "tool",
+            "domain": "education"
+        },
+        {
+            "id": "edu_learning_style",
+            "text": "Learning styles are preferred ways of processing information",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_visual",
+            "text": "Visual learners prefer images and spatial understanding",
+            "type": "learning_style",
+            "domain": "education"
+        },
+        {
+            "id": "edu_auditory",
+            "text": "Auditory learners prefer sound and music",
+            "type": "learning_style",
+            "domain": "education"
+        },
+        {
+            "id": "edu_kinesthetic",
+            "text": "Kinesthetic learners prefer physical activity and hands-on",
+            "type": "learning_style",
+            "domain": "education"
+        },
+        {
+            "id": "edu_constructivism",
+            "text": "Constructivism views learning as building knowledge through experience",
+            "type": "theory",
+            "domain": "education"
+        },
+        {
+            "id": "edu_behaviorism",
+            "text": "Behaviorism focuses on observable behaviors and reinforcement",
+            "type": "theory",
+            "domain": "education"
+        },
+        {
+            "id": "edu_cognitivism",
+            "text": "Cognitivism studies mental processes in learning",
+            "type": "theory",
+            "domain": "education"
+        },
+        {
+            "id": "edu_zone_proximal",
+            "text": "Zone of Proximal Development is the gap between current and potential ability",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_mastery_learning",
+            "text": "Mastery learning ensures students master content before advancing",
+            "type": "approach",
+            "domain": "education"
+        },
+        {
+            "id": "edu_growth_mindset",
+            "text": "Growth mindset believes abilities can be developed",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_fixed_mindset",
+            "text": "Fixed mindset believes abilities are static",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_self_efficacy",
+            "text": "Self-efficacy is belief in one's ability to succeed",
+            "type": "concept",
+            "domain": "education"
+        },
+        {
+            "id": "edu_inclusive",
+            "text": "Inclusive education serves all students including those with disabilities",
+            "type": "approach",
+            "domain": "education"
+        },
+        {
+            "id": "edu_universal_design",
+            "text": "Universal Design for Learning provides multiple means of engagement",
+            "type": "framework",
+            "domain": "education"
+        },
+        {
+            "id": "edu_special_education",
+            "text": "Special education provides tailored instruction for students with needs",
+            "type": "field",
+            "domain": "education"
+        },
+        {
+            "id": "edu_iep",
+            "text": "Individualized Education Program customizes learning for special needs",
+            "type": "plan",
+            "domain": "education"
+        },
+        {
+            "id": "edu_literacy",
+            "text": "Literacy is the ability to read and write",
+            "type": "skill",
+            "domain": "education"
+        },
+        {
+            "id": "edu_numeracy",
+            "text": "Numeracy is the ability to understand and work with numbers",
+            "type": "skill",
+            "domain": "education"
+        },
+        {
+            "id": "edu_digital_literacy",
+            "text": "Digital literacy is the ability to use technology effectively",
+            "type": "skill",
+            "domain": "education"
+        },
+        {
+            "id": "edu_stem",
+            "text": "STEM education focuses on science, technology, engineering, and math",
+            "type": "field",
+            "domain": "education"
+        },
+        {
+            "id": "edu_steam",
+            "text": "STEAM adds arts to STEM education",
+            "type": "field",
+            "domain": "education"
+        },
+        {
+            "id": "edu_21st_century",
+            "text": "21st century skills include critical thinking, communication, collaboration",
+            "type": "framework",
+            "domain": "education"
+        },
+        {
+            "id": "edu_personalized",
+            "text": "Personalized learning adapts to individual student pace and interests",
+            "type": "approach",
+            "domain": "education"
+        },
+        {
+            "id": "edu_adaptive",
+            "text": "Adaptive learning uses technology to adjust difficulty",
+            "type": "technology",
+            "domain": "education"
+        }
+    ],
+    "edges": [
+        {
+            "source": "edu_pedagogy",
+            "target": "edu_learning",
+            "relationship": "facilitates"
+        },
+        {
+            "source": "edu_curriculum",
+            "target": "edu_pedagogy",
+            "relationship": "guides"
+        },
+        {
+            "source": "edu_assessment",
+            "target": "edu_learning",
+            "relationship": "measures"
+        },
+        {
+            "source": "edu_formative",
+            "target": "edu_assessment",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_summative",
+            "target": "edu_assessment",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_bloom_taxonomy",
+            "target": "edu_critical_thinking",
+            "relationship": "includes"
+        },
+        {
+            "source": "edu_metacognition",
+            "target": "edu_learning",
+            "relationship": "enhances"
+        },
+        {
+            "source": "edu_scaffolding",
+            "target": "edu_zone_proximal",
+            "relationship": "supports"
+        },
+        {
+            "source": "edu_differentiation",
+            "target": "edu_pedagogy",
+            "relationship": "technique_of"
+        },
+        {
+            "source": "edu_collaborative_learning",
+            "target": "edu_active_learning",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_inquiry_based",
+            "target": "edu_active_learning",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_project_based",
+            "target": "edu_active_learning",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_flipped_classroom",
+            "target": "edu_blended_learning",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_blended_learning",
+            "target": "edu_online_learning",
+            "relationship": "includes"
+        },
+        {
+            "source": "edu_lms",
+            "target": "edu_online_learning",
+            "relationship": "enables"
+        },
+        {
+            "source": "edu_mooc",
+            "target": "edu_online_learning",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_gamification",
+            "target": "edu_motivation",
+            "relationship": "increases"
+        },
+        {
+            "source": "edu_intrinsic",
+            "target": "edu_motivation",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_extrinsic",
+            "target": "edu_motivation",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_feedback",
+            "target": "edu_assessment",
+            "relationship": "part_of"
+        },
+        {
+            "source": "edu_rubric",
+            "target": "edu_assessment",
+            "relationship": "tool_for"
+        },
+        {
+            "source": "edu_visual",
+            "target": "edu_learning_style",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_auditory",
+            "target": "edu_learning_style",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_kinesthetic",
+            "target": "edu_learning_style",
+            "relationship": "type_of"
+        },
+        {
+            "source": "edu_constructivism",
+            "target": "edu_learning",
+            "relationship": "theory_of"
+        },
+        {
+            "source": "edu_behaviorism",
+            "target": "edu_learning",
+            "relationship": "theory_of"
+        },
+        {
+            "source": "edu_cognitivism",
+            "target": "edu_learning",
+            "relationship": "theory_of"
+        },
+        {
+            "source": "edu_mastery_learning",
+            "target": "edu_assessment",
+            "relationship": "uses"
+        },
+        {
+            "source": "edu_growth_mindset",
+            "target": "edu_self_efficacy",
+            "relationship": "promotes"
+        },
+        {
+            "source": "edu_universal_design",
+            "target": "edu_inclusive",
+            "relationship": "supports"
+        },
+        {
+            "source": "edu_iep",
+            "target": "edu_special_education",
+            "relationship": "part_of"
+        },
+        {
+            "source": "edu_digital_literacy",
+            "target": "edu_21st_century",
+            "relationship": "part_of"
+        },
+        {
+            "source": "edu_steam",
+            "target": "edu_stem",
+            "relationship": "extends"
+        },
+        {
+            "source": "edu_personalized",
+            "target": "edu_adaptive",
+            "relationship": "uses"
+        },
+        {
+            "source": "edu_adaptive",
+            "target": "edu_lms",
+            "relationship": "implemented_in"
+        }
+    ]
+}
