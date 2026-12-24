@@ -124,4 +124,4 @@ On Windows, after installing dependencies, you can also run `run_all.bat`.
 
 ## Author
 
-**Shivani** ([@shivani-r-m](https://github.com/shivani-r-m))
+**Shivani R M** ([@shivani-r-m](https://github.com/shivani-r-m))
